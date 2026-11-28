@@ -1,144 +1,129 @@
-<!-- GitHub profile: pushkkal0201-bit/pushkkal0201-bit -->
-<!-- All future-* SVG assets are local, script-free, and decorative. -->
+<!-- GitHub profile README: keep this file in the root of pushkkal0201-bit/pushkkal0201-bit. -->
+<!-- The original animated Matrix portrait is kept in the repository root, unchanged. -->
 
 <div align="center">
-  <img width="100%" src="./assets/future-hero.svg" alt="Pushkkal Gupta — AI engineering and software systems, University of Lucknow" />
-  <h1>Pushkkal Gupta</h1>
-  <p><strong>AI engineering · Intelligent systems · Software architecture</strong></p>
-  <p>B.Tech CSE (Artificial Intelligence) · University of Lucknow<br />Intern · Dezinet Pvt. Ltd.</p>
-  <a href="https://github.com/pushkkal0201-bit"><img src="https://img.shields.io/badge/GITHUB-0B1821?style=for-the-badge&amp;logo=github&amp;logoColor=7DFBD1" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/pushkkal-gupta-1410b6407/"><img src="https://img.shields.io/badge/LINKEDIN-0B1821?style=for-the-badge&amp;logo=linkedin&amp;logoColor=66C9FF" alt="LinkedIn" /></a>
-  <a href="https://pushkkal0201-bit.github.io/my-portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-0B1821?style=for-the-badge&amp;logo=vercel&amp;logoColor=A99BFF" alt="Portfolio" /></a>
-  <a href="mailto:pushkkal0201@gmail.com"><img src="https://img.shields.io/badge/CONTACT-0B1821?style=for-the-badge&amp;logo=gmail&amp;logoColor=7DFBD1" alt="Email" /></a>
-  <p><a href="#01--project-index">Projects</a> · <a href="#02--intelligence-pipeline">Architecture</a> · <a href="#03--research-directions">Research</a> · <a href="#04--technical-stack">Stack</a> · <a href="#05--milestones">Milestones</a> · <a href="#06--activity">Activity</a></p>
+  <img width="100%" src="./pushkkal_green_matrix_ascii_animated.svg" alt="Animated green Matrix-style ASCII portrait of Pushkkal" />
+
+  <h1>Hey, I'm Pushkkal.</h1>
+
+  <p>
+    <strong>CSE (Artificial Intelligence) student</strong> · University of Lucknow<br/>
+    <strong>Intern</strong> · Dezinet Pvt. Ltd.
+  </p>
+
+  <p><em>Building things, breaking assumptions, and learning how the whole system fits together.</em></p>
+
+  <p>
+    <a href="https://github.com/pushkkal0201-bit"><img alt="GitHub profile" src="https://img.shields.io/badge/GitHub-101C17?style=for-the-badge&amp;logo=github&amp;logoColor=7CF6A4" /></a>
+    <a href="https://www.linkedin.com/in/pushkkal-gupta-1410b6407/"><img alt="LinkedIn profile" src="https://img.shields.io/badge/LinkedIn-101C17?style=for-the-badge&amp;logo=linkedin&amp;logoColor=7CF6A4" /></a>
+    <a href="https://pushkkal0201-bit.github.io/my-portfolio/"><img alt="Personal portfolio" src="https://img.shields.io/badge/Portfolio-101C17?style=for-the-badge&amp;logo=vercel&amp;logoColor=7CF6A4" /></a>
+    <a href="mailto:pushkkal0201@gmail.com"><img alt="Email Pushkkal" src="https://img.shields.io/badge/Email-101C17?style=for-the-badge&amp;logo=gmail&amp;logoColor=7CF6A4" /></a>
+  </p>
+
+  <p>
+    <a href="#a-little-about-me">About</a> &nbsp;·&nbsp;
+    <a href="#currently-working-on-auralis">Current build</a> &nbsp;·&nbsp;
+    <a href="#things-i-use-and-learn-with">Tech</a> &nbsp;·&nbsp;
+    <a href="#other-things-im-exploring">More projects</a> &nbsp;·&nbsp;
+    <a href="#github-activity">Activity</a>
+  </p>
 </div>
 
-```yaml
-profile:
-  discipline: Computer Science & Artificial Intelligence
-  focus: [applied AI, agentic systems, backend engineering]
-  foundations: [data structures, algorithms, computer vision]
-  exploring: [decision intelligence, local inference, neurorobotics]
-  approach: build -> test -> understand -> iterate
-```
+<p align="center">
+  <img width="100%" src="./assets/build-signals.svg" alt="Animated status strip: Java and DSA, backend systems, AI and machine learning" />
+</p>
 
-I'm a second-year CSE (AI) student interested in the engineering around intelligent systems: how information is retrieved, how models interact with software, how outputs are verified, and how decisions can be explained. I enjoy working through the less visible parts of a system as much as building its interface.
+## A little about me
 
-<details>
-<summary><strong>Original Matrix identity</strong></summary>
-<br />
-<img width="100%" src="./pushkkal_green_matrix_ascii_animated.svg" alt="Original animated green Matrix ASCII portrait" />
-</details>
+I'm in my second year of CSE (Artificial Intelligence). I started out spending a lot of time with Java and DSA, and lately I've been getting more interested in how complete applications work — not just the algorithm, but the APIs, data, and decisions around it.
 
-## 01 / Project index
+I like building a rough first version, figuring out why parts of it don't work, and improving it from there. Most of my projects are still evolving, and I prefer showing that process rather than pretending everything is finished.
 
-<img width="100%" src="./assets/future-projects.svg" alt="Animated index of eight selected AI and software projects" />
-
-| System | Engineering focus |
-| :--- | :--- |
-| **Praman** | Knowledge retrieval, claim-level evidence, agent workflows, predictive analysis and decision governance. |
-| **PrepEzy** | Local AI inference, adaptive practice, interview feedback and skill-gap analysis. |
-| **[Aadharshila](https://github.com/pushkkal0201-bit/AadharShila)** | Mortgage eligibility calculations, policy evaluation, evidence reconciliation and audit history. |
-| **[ForgeAI](https://github.com/pushkkal0201-bit/ForgeAI)** | AI-assisted coding workflows and CLI tooling built on the open-source Qwen Code project. |
-| **[Auralis](https://github.com/pushkkal0201-bit/Auralis_Job_Search)** | Opportunity discovery, candidate-fit assessment and application preparation. |
-| **CovenantX** | Evidence-assisted milestone verification and payment workflows. |
-| **Fasal-Mitra** | Satellite imagery, spectral features and machine learning for crop mapping. |
-| **AirCursor** | Computer vision and phone motion sensors for human-computer interaction. |
-
-<sub>Projects are at different stages. These descriptions represent their technical scope and development direction, not claims that all features are complete or production-ready.</sub>
-
-**[Browse all repositories →](https://github.com/pushkkal0201-bit?tab=repositories)**
+<table>
+  <tr>
+    <td width="34%" valign="top">
+      <strong>Now learning</strong><br/>
+      Backend systems, AI/ML, and practical automation.
+    </td>
+    <td width="33%" valign="top">
+      <strong>At work</strong><br/>
+      Intern at Dezinet Pvt. Ltd.
+    </td>
+    <td width="33%" valign="top">
+      <strong>One milestone</strong><br/>
+      3rd place · college Code Sprint 2026.
+    </td>
+  </tr>
+</table>
 
 <details>
-<summary><strong>Explore project workflows</strong></summary>
-<br />
-<a href="https://github.com/pushkkal0201-bit/AadharShila"><img width="100%" src="./assets/aadharshila-workflow.svg" alt="Aadharshila conceptual evidence and policy workflow" /></a>
-<a href="https://github.com/pushkkal0201-bit/Auralis_Job_Search"><img width="100%" src="./assets/auralis-workbench.svg" alt="Auralis conceptual job-search workflow" /></a>
-<p>These illustrations describe workflows, not screenshots of deployed applications.</p>
+<summary><strong>A bit more about how I build</strong></summary>
+
+I usually start with the smallest version I can test. Then I work through the less visible parts: how data moves, how an API responds when something goes wrong, and whether the result is actually useful. I care more about being able to explain a design choice than making a prototype look finished.
+
 </details>
 
-## 02 / Intelligence pipeline
+## Currently working on: Auralis
 
-<img width="100%" src="./assets/future-pipeline.svg" alt="Animated conceptual pipeline: ingestion, retrieval, reasoning, verification and delivery" />
+<a href="https://github.com/pushkkal0201-bit/Auralis_Job_Search">
+  <img width="100%" src="./assets/auralis-workbench.svg" alt="Illustrated Auralis job-search workflow: discover opportunities, assess fit, prepare applications" />
+</a>
 
-A model is only one component of a useful AI system. My projects explore the surrounding layers as well: data pipelines, retrieval, orchestration, evaluation, application interfaces and governance.
+**[Auralis](https://github.com/pushkkal0201-bit/Auralis_Job_Search)** is where I'm exploring an AI-assisted job-search workflow: finding openings, assessing fit, and organizing the steps around an application.
 
-```text
-SYSTEM BOUNDARY
-├── Data layer         ingestion / normalization / indexing
-├── Intelligence      retrieval / inference / agent state
-├── Verification       evidence / policy / evaluation
-├── Delivery           APIs / UI / decision explanations
-└── Reliability        testing / security / auditability
-```
+<details>
+<summary><strong>See the workflow I'm exploring</strong></summary>
 
-<sub>A conceptual architecture of the areas I work on and explore, not a single deployed system.</sub>
+1. **Find** relevant job openings.
+2. **Assess** how an opening lines up with a candidate's experience.
+3. **Organize** application preparation and the steps that follow.
 
-## 03 / Research directions
+The illustration above is a workflow visual, not a screenshot of a finished product.
 
-<img width="100%" src="./assets/future-neural.svg" alt="Illustrative animated neural network with moving signals between layers" />
+</details>
 
-| Domain | Questions I'm exploring |
-| :--- | :--- |
-| **Retrieval-augmented generation** | How can retrieval, reranking and citations make generated answers more dependable? |
-| **Agentic AI** | How can stateful agents use tools while remaining bounded and reviewable? |
-| **Decision intelligence** | How can evidence, prediction and policy be combined into explainable recommendations? |
-| **Local inference** | How can useful AI workloads run within ordinary hardware and memory constraints? |
-| **Computer vision & neurorobotics** | How can perception, learning and feedback contribute to intelligent interaction? |
+## Things I use and learn with
 
-<sub>The neural visualization is decorative, not live model telemetry or a trained network.</sub>
+| Programming | AI / data | Software & tooling |
+| :--- | :--- | :--- |
+| `Java` · `Python` · `C` · `JavaScript` | `OpenCV` · `NumPy` · `Pandas` · `scikit-learn` | `Git` · `GitHub` · `APIs` |
 
-## 04 / Technical stack
+<sub>Not an exhaustive skill list — just the tools most relevant to the work I share here. Some are still part of my learning process.</sub>
 
-<img width="100%" src="./assets/future-toolkit.svg" alt="Animated technology matrix: languages, AI, LLM systems, applications, data layer and engineering" />
+## Other things I'm exploring
+
+Beyond Auralis, I've worked on computer-vision experiments, including a Java/OpenCV attendance-system prototype. I'm also interested in systems design and understanding how small projects can become reliable applications.
+
+<a href="https://github.com/pushkkal0201-bit/AadharShila">
+  <img width="100%" src="./assets/aadharshila-workflow.svg" alt="Aadharshila mortgage-underwriting workflow: evidence, policy checks, explained assessment" />
+</a>
+
+**[Aadharshila](https://github.com/pushkkal0201-bit/AadharShila)** — an evidence-driven mortgage underwriting prototype for Home Loans and Loan Against Property. It brings eligibility calculations, evidence checks, policy decisions, and assessment history into one workflow.
+
+<details>
+<summary><strong>Other experiments and interests</strong></summary>
+
+- **Computer vision:** a Java/OpenCV attendance-system prototype and other hands-on experiments.
+- **Systems design:** understanding APIs, boundaries, failure handling, and how small apps become more reliable.
+- **Industrial AI:** exploring time-series anomaly detection and edge inference.
+
+</details>
+
+## GitHub activity
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Python-0B1821?style=flat-square&amp;logo=python&amp;logoColor=7DFBD1" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-0B1821?style=flat-square&amp;logo=openjdk&amp;logoColor=7DFBD1" alt="Java" />
-  <img src="https://img.shields.io/badge/C-0B1821?style=flat-square&amp;logo=c&amp;logoColor=7DFBD1" alt="C" />
-  <img src="https://img.shields.io/badge/JavaScript-0B1821?style=flat-square&amp;logo=javascript&amp;logoColor=7DFBD1" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/OpenCV-0B1821?style=flat-square&amp;logo=opencv&amp;logoColor=66C9FF" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/scikit--learn-0B1821?style=flat-square&amp;logo=scikitlearn&amp;logoColor=66C9FF" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/NumPy-0B1821?style=flat-square&amp;logo=numpy&amp;logoColor=66C9FF" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-0B1821?style=flat-square&amp;logo=pandas&amp;logoColor=66C9FF" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Ollama-0B1821?style=flat-square&amp;logo=ollama&amp;logoColor=A99BFF" alt="Ollama" />
-  <img src="https://img.shields.io/badge/LangChain-0B1821?style=flat-square&amp;logo=langchain&amp;logoColor=A99BFF" alt="LangChain" />
-  <img src="https://img.shields.io/badge/LangGraph-0B1821?style=flat-square&amp;logoColor=A99BFF" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/FastAPI-0B1821?style=flat-square&amp;logo=fastapi&amp;logoColor=7DFBD1" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Next.js-0B1821?style=flat-square&amp;logo=nextdotjs&amp;logoColor=7DFBD1" alt="Next.js" />
-  <img src="https://img.shields.io/badge/PostgreSQL-0B1821?style=flat-square&amp;logo=postgresql&amp;logoColor=66C9FF" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Supabase-0B1821?style=flat-square&amp;logo=supabase&amp;logoColor=66C9FF" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Docker-0B1821?style=flat-square&amp;logo=docker&amp;logoColor=A99BFF" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-0B1821?style=flat-square&amp;logo=git&amp;logoColor=A99BFF" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-0B1821?style=flat-square&amp;logo=githubactions&amp;logoColor=A99BFF" alt="GitHub Actions" />
+  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=pushkkal0201-bit&amp;bg_color=0B1018&amp;color=B6C7D5&amp;line=28C6AC&amp;point=8CEBDD&amp;area=true&amp;hide_border=true&amp;custom_title=Recent%20activity" alt="Recent GitHub contribution activity graph" />
 </div>
 
-<sub>Technologies used in projects or actively being learned; not proficiency ratings.</sub>
-
-## 05 / Milestones
-
-| Year | Milestone |
-| :--- | :--- |
-| 2026 | **3rd place** — Code Sprint, University of Lucknow |
-| 2026 | **Shortlisted** — E-Cell IIT Bombay × everseen CV Hackathon |
-| 2026 | **Round 2 shortlist** — Build with Bharat 4.0 |
-| 2026 | **Special mention** — Fasal-Mitra crop-mapping project |
-
-I also practice competitive programming and data structures to strengthen the foundations behind my project work.
-
-[Codeforces profile](https://codeforces.com/profile/Pushkkal_Gupta) · [More projects](https://github.com/pushkkal0201-bit?tab=repositories)
-
-## 06 / Activity
-
+<!-- This animation is generated by the existing contribution-snake workflow on the output branch. -->
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pushkkal0201-bit&amp;bg_color=0B1821&amp;color=B6CBD5&amp;line=7DFBD1&amp;point=66C9FF&amp;area=true&amp;hide_border=true&amp;custom_title=Contribution%20timeline" alt="GitHub contribution activity timeline" />
-  <img width="100%" src="https://raw.githubusercontent.com/pushkkal0201-bit/pushkkal0201-bit/output/neon-snake.svg" alt="Animated GitHub contribution snake" />
+  <img width="96%" src="https://raw.githubusercontent.com/pushkkal0201-bit/pushkkal0201-bit/output/neon-snake.svg" alt="Animated GitHub contribution snake" />
 </div>
 
 ---
 
 <div align="center">
-  <img width="100%" src="./assets/future-footer.svg" alt="Build. Measure. Learn. Repeat. Open to research and collaboration." />
-  <p><a href="https://pushkkal0201-bit.github.io/my-portfolio/">Portfolio</a> · <a href="https://www.linkedin.com/in/pushkkal-gupta-1410b6407/">LinkedIn</a> · <a href="https://medium.com/@pushkkalgupta">Writing</a> · <a href="mailto:pushkkal0201@gmail.com">Email</a></p>
-  <sub>Local SVG animations · No scripts · Static fallback · Illustrative signals, real contribution graph.</sub>
+  <p>I occasionally write about what I'm learning, too: <a href="https://medium.com/@pushkkalgupta"><strong>Medium</strong></a>.</p>
+  <p>If you have feedback on a project, feel free to <a href="mailto:pushkkal0201@gmail.com">reach out</a>.</p>
+  <sub>Built to be read on GitHub: links, expandable sections, and self-contained SVG illustrations. No scripts required.</sub>
 </div>
