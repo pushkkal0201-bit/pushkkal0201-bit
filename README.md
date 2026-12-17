@@ -18,6 +18,8 @@ These days I work on retrieval, developer tools and computer vision. I like proj
 **Currently building** &nbsp; [KavachAI](https://github.com/pushkkal0201-bit/KavachAI) · A content moderation API with a review fallback.  
 **Practicing** &nbsp; [ML implementations](https://github.com/pushkkal0201-bit/TensorTonic-Solutions) in Python and [data structures and algorithms](https://leetcode.com/u/pushkkal_dev/) in Java.
 
+[Featured work](#featured-work) &nbsp; / &nbsp; [Run the examples](#run-the-examples) &nbsp; / &nbsp; [More projects](#more-projects) &nbsp; / &nbsp; [Toolkit](#engineering-toolkit)
+
 ## Featured work
 
 <a href="https://github.com/pushkkal0201-bit/RAG_Foundry"><img width="100%" src="./assets/rag_foundry-case.svg" alt="RAG_Foundry · SciFact Recall@10 — BM25 78.16%, MiniLM 78.33%, equal-weight hybrid 83.77%" /></a>
@@ -97,12 +99,88 @@ The webcam controller scales its **pinch threshold to palm width**. As the hand 
 
 </details>
 
+<a href="https://github.com/pushkkal0201-bit/Pheno-Crop-Analytics"><img width="100%" src="./assets/pheno-case.svg" alt="Pheno Crop Analytics · Animated field illustration and crop health weights of 50% NDVI, 30% NDMI and 20% NDWI" /></a>
+
+### [Pheno Crop Analytics](https://github.com/pushkkal0201-bit/Pheno-Crop-Analytics) · Where should a field team look first?
+
+I led **Team Orbit Eyes** on a crop-monitoring project for Varanasi. We combined Sentinel-1 radar and Sentinel-2 optical imagery in Google Earth Engine to study vegetation and moisture across different crops.
+
+The interesting case is a field that still looks green while its moisture signal is falling. A greenness map alone can miss that change. Our prototype combines three satellite indices into a score that helps flag fields for closer inspection.
+
+<details>
+<summary><strong>How the crop health score works</strong></summary>
+
+| Satellite index | Weight | What it contributes |
+| :--- | ---: | :--- |
+| NDVI | 50% | Vegetation greenness |
+| NDMI | 30% | Vegetation moisture |
+| NDWI | 20% | Surface water signal |
+
+The code rescales each index to a 0–1 range, takes a weighted average and multiplies by 100. With normalized values of 0.8, 0.4 and 0.3, the score is **58/100**. If the moisture value drops to 0.2 while the other values stay fixed, the score falls to **52/100**.
+
+That example illustrates the weighting. Confirming actual water stress requires field observations.
+
+[Satellite preprocessing](https://github.com/pushkkal0201-bit/Pheno-Crop-Analytics/blob/main/data%20processing.js) · [Health score implementation](https://github.com/pushkkal0201-bit/Pheno-Crop-Analytics/blob/main/ai%20crop%20monitoring.js) · [Earth Engine dashboard](https://github.com/pushkkal0201-bit/Pheno-Crop-Analytics/blob/main/intelligence%20dashboard.js)
+
+</details>
+
+## Run the examples
+
+Three small experiments you can run from the root of each linked repository.
+
+<details>
+<summary><strong>RAG_Foundry</strong> · Compare a full scan with an inverted index</summary>
+
+[Benchmark source](https://github.com/pushkkal0201-bit/RAG_Foundry/blob/main/benchmarks/foundry_sparse.py) · Python 3.10+
+
+```bash
+python -m benchmarks.foundry_sparse --sizes 1000
+```
+
+One local run on Linux with Python 3.12 and 1,000 synthetic chunks gave these results.
+
+| Measurement | Full scan | Inverted index |
+| :--- | ---: | ---: |
+| Build time | 14.14 ms | 33.19 ms |
+| Median rare-term lookup | 0.394 ms | 0.005 ms |
+| Peak traced allocations | 2.40 MiB | 3.04 MiB |
+
+The index cost more to build but saved time on repeated lookups. Try adding `10000` after `1000` to see how the trade-off changes on your machine.
+
+</details>
+
+<details>
+<summary><strong>ForgeAI</strong> · Run the five change-impact tests</summary>
+
+[Test source](https://github.com/pushkkal0201-bit/ForgeAI/blob/main/packages/core/forgeimpact/index.test.mjs) · Node.js 22+ with project dependencies installed
+
+```bash
+npm run forgeimpact:test
+```
+
+**5/5 passed** in a local run with Node.js 24. The suite checks indirect dependencies, missing index entries, changes to test files, paths outside the checkout and how Git treats untracked files.
+
+</details>
+
+<details>
+<summary><strong>ProofPay</strong> · Reconcile a sample invoice</summary>
+
+[Sample input](https://github.com/pushkkal0201-bit/ProofPay/blob/main/examples/PP-1042.json) · Run in a Python virtual environment
+
+```bash
+python -m pip install -r requirements.txt
+python -m proofpay --analyze examples/PP-1042.json
+```
+
+Look for the ledger summary. The expected outstanding amount is **13,110,000 paise**. To explore why the balance and the delivery evidence are separate, compare the two invoiced units with the quantity in the receipt.
+
+</details>
+
 ## More projects
 
 | Project | What I'm exploring |
 | :--- | :--- |
 | [KavachAI](https://github.com/pushkkal0201-bit/KavachAI) | **AI safety.** The API defaults to review while inference is unconfigured. My next step is to evaluate false positives on held-out prompts. |
-| [Pheno Crop Analytics](https://github.com/pushkkal0201-bit/Pheno-Crop-Analytics) | **Geospatial ML.** I led Team Orbit Eyes in combining Sentinel-1 radar and Sentinel-2 optical data to study crop types and moisture stress around Varanasi. |
 | [AadharShila](https://github.com/pushkkal0201-bit/AadharShila) | **Decision support.** A mortgage underwriting simulation that saves the policy and evidence behind a decision so a reviewer can revisit it later. |
 | [PrepEzy](https://github.com/pushkkal0201-bit/PrepEzy) | **Education.** A local workspace for coding assessments, SQL practice and mock interviews. |
 | [Auralis](https://github.com/pushkkal0201-bit/Auralis_Job_Search) | **Job search.** Match openings to a candidate’s experience and organize application preparation. |
