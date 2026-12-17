@@ -18,7 +18,7 @@ These days I work on retrieval, developer tools and computer vision. I like proj
 **Currently building** &nbsp; [KavachAI](https://github.com/pushkkal0201-bit/KavachAI) · A content moderation API with a review fallback.  
 **Practicing** &nbsp; [ML implementations](https://github.com/pushkkal0201-bit/TensorTonic-Solutions) in Python and [data structures and algorithms](https://leetcode.com/u/pushkkal_dev/) in Java.
 
-[Featured work](#featured-work) &nbsp; / &nbsp; [Run the examples](#run-the-examples) &nbsp; / &nbsp; [More projects](#more-projects) &nbsp; / &nbsp; [Toolkit](#engineering-toolkit)
+[Featured work](#featured-work) &nbsp; / &nbsp; [Run the examples](#run-the-examples) &nbsp; / &nbsp; [Project guide](https://github.com/pushkkal0201-bit/pushkkal0201-bit/blob/main/docs/project-guide.md) &nbsp; / &nbsp; [More projects](#more-projects) &nbsp; / &nbsp; [Toolkit](#engineering-toolkit)
 
 ## Featured work
 
@@ -124,6 +124,45 @@ That example illustrates the weighting. Confirming actual water stress requires 
 
 </details>
 
+<a href="https://github.com/pushkkal0201-bit/Edge-telemetry-anomaly-engine-"><img width="100%" src="./assets/edge-telemetry.svg" alt="Edge Telemetry · Illustrative reconstruction error crossing an anomaly threshold" /></a>
+
+### [Edge Telemetry](https://github.com/pushkkal0201-bit/Edge-telemetry-anomaly-engine-) · How can a sensor tell us something has changed?
+
+This prototype trains a temporal convolutional autoencoder to reconstruct windows of eight simulated sensor channels. The idea is to learn normal behavior first. When a window becomes hard to reconstruct, its error gives us a signal to investigate.
+
+The training script sets the threshold at the **99th percentile of validation errors**. That choice determines when to flag a window. It does not tell us which component failed.
+
+<details>
+<summary><strong>Follow a sensor window from training to the dashboard</strong></summary>
+
+1. Normalize the readings with statistics calculated on the training split.
+2. Fit the PyTorch model, then use held-out normal windows to set the threshold.
+3. Export to ONNX for CPU inference and compare latency using the benchmark script.
+4. Inspect the synthetic stream in the dashboard. Check model readiness separately from API health.
+
+The demonstration uses simulated faults. Real equipment would need independent validation and calibration.
+
+[Training code](https://github.com/pushkkal0201-bit/Edge-telemetry-anomaly-engine-/blob/main/models/train.py) · [Latency benchmark](https://github.com/pushkkal0201-bit/Edge-telemetry-anomaly-engine-/blob/main/benchmarks/benchmark_latency.py) · [Workflow and readiness check](https://github.com/pushkkal0201-bit/pushkkal0201-bit/blob/main/docs/project-guide.md#edge-telemetry)
+
+</details>
+
+<a href="https://github.com/pushkkal0201-bit/CovenantX-PayPal"><img width="100%" src="./assets/covenantx.svg" alt="CovenantX · A sample USD 5,000 milestone with a USD 500 deduction yields a USD 4,500 proposal" /></a>
+
+### [CovenantX](https://github.com/pushkkal0201-bit/CovenantX-PayPal) · Who decides what a missed software requirement costs?
+
+A client and vendor agree on a coverage target before delivery. The review model interprets the submitted evidence, while Python code compares measurements with the contract and calculates deductions.
+
+In the sample, **78% coverage** falls short of an **85% target**. The agreed USD 500 deduction takes a USD 5,000 milestone to USD 4,500. A reviewer can trace that change back to the clause and report.
+
+<details>
+<summary><strong>Inspect the evidence and settlement checks</strong></summary>
+
+The app parses coverage, performance and security reports. If the model contradicts a measurement or quotes text missing from the submitted evidence, the server puts the proposal on hold. The labeled demo cannot authorize payment.
+
+[Report parsers](https://github.com/pushkkal0201-bit/CovenantX-PayPal/blob/main/apps/api/covenantx/artifacts.py) · [Deduction logic](https://github.com/pushkkal0201-bit/CovenantX-PayPal/blob/main/apps/api/covenantx/domain.py) · [Sandbox walkthrough](https://github.com/pushkkal0201-bit/pushkkal0201-bit/blob/main/docs/project-guide.md#covenantx)
+
+</details>
+
 ## Run the examples
 
 Three small experiments you can run from the root of each linked repository.
@@ -178,13 +217,18 @@ Look for the ledger summary. The expected outstanding amount is **13,110,000 pai
 
 ## More projects
 
-| Project | What I'm exploring |
-| :--- | :--- |
-| [KavachAI](https://github.com/pushkkal0201-bit/KavachAI) | **AI safety.** The API defaults to review while inference is unconfigured. My next step is to evaluate false positives on held-out prompts. |
-| [AadharShila](https://github.com/pushkkal0201-bit/AadharShila) | **Decision support.** A mortgage underwriting simulation that saves the policy and evidence behind a decision so a reviewer can revisit it later. |
-| [PrepEzy](https://github.com/pushkkal0201-bit/PrepEzy) | **Education.** A local workspace for coding assessments, SQL practice and mock interviews. |
-| [Auralis](https://github.com/pushkkal0201-bit/Auralis_Job_Search) | **Job search.** Match openings to a candidate’s experience and organize application preparation. |
-| [TensorTonic Solutions](https://github.com/pushkkal0201-bit/TensorTonic-Solutions) | **ML fundamentals.** Python exercises covering numerical methods, optimization and evaluation metrics. |
+[**Open the full project guide**](https://github.com/pushkkal0201-bit/pushkkal0201-bit/blob/main/docs/project-guide.md) for ten workflow diagrams, source links and checks you can try.
+
+| Repository | Area | Workflow |
+| :--- | :--- | :--- |
+| [SyncCart AI](https://github.com/pushkkal0201-bit/SyncCart-AI) | Retail operations | [Resolve mismatches between shelf activity and customer scans.](https://github.com/pushkkal0201-bit/pushkkal0201-bit/blob/main/docs/project-guide.md#synccart-ai) |
+| [Praman](https://github.com/pushkkal0201-bit/Praman) | Document retrieval | [Inspect the source behind a retrieved passage.](https://github.com/pushkkal0201-bit/pushkkal0201-bit/blob/main/docs/project-guide.md#praman) |
+| [Auralis Interview Studio](https://github.com/pushkkal0201-bit/auralis-interview-studio) | Interview practice | [Link interview feedback to actual answers.](https://github.com/pushkkal0201-bit/pushkkal0201-bit/blob/main/docs/project-guide.md#auralis-interview-studio) |
+| [KavachAI](https://github.com/pushkkal0201-bit/KavachAI) | AI safety | [Separate model output from a moderation decision.](https://github.com/pushkkal0201-bit/pushkkal0201-bit/blob/main/docs/project-guide.md#kavachai) |
+| [AadharShila](https://github.com/pushkkal0201-bit/AadharShila) | Decision support | [Reconstruct a simulated mortgage decision.](https://github.com/pushkkal0201-bit/pushkkal0201-bit/blob/main/docs/project-guide.md#aadharshila) |
+| [PrepEzy](https://github.com/pushkkal0201-bit/PrepEzy) | Learning tools | [Use prior practice to choose the next interview question.](https://github.com/pushkkal0201-bit/pushkkal0201-bit/blob/main/docs/project-guide.md#prepezy) |
+| [Auralis Job Search](https://github.com/pushkkal0201-bit/Auralis_Job_Search) | Career tools | [Take a job posting from discovery through interview preparation.](https://github.com/pushkkal0201-bit/pushkkal0201-bit/blob/main/docs/project-guide.md#auralis-job-search) |
+| [TensorTonic Solutions](https://github.com/pushkkal0201-bit/TensorTonic-Solutions) | ML fundamentals | [Work through optimizers and ranking metrics in Python.](https://github.com/pushkkal0201-bit/pushkkal0201-bit/blob/main/docs/project-guide.md#tensortonic-solutions) |
 
 ## Engineering toolkit
 
