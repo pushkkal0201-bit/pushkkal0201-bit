@@ -5,13 +5,24 @@
 <clipPath id="field"><path d="M456 106 596 38 744 107 601 179Z"/></clipPath>
 <linearGradient id="beam"><stop stop-color="#ccff93" stop-opacity="0"/><stop offset="1" stop-color="#ccff93" stop-opacity=".55"/></linearGradient>
 <style>text{font-family:Arial,Helvetica,sans-serif;fill:#f3faf7}.scan{animation:scan 4s ease-in-out infinite}@keyframes scan{0%{transform:translateX(-100px)}100%{transform:translateX(320px)}}@media(prefers-reduced-motion:reduce){.scan{display:none}}</style>
-</defs>
+<linearGradient id="light"><stop stop-color="#c2f284" stop-opacity="0"/><stop offset="1" stop-color="#c2f284"/></linearGradient><style>
+@keyframes circuit{from{stroke-dashoffset:540}to{stroke-dashoffset:0}}
+@keyframes ripple{0%{transform:scale(.3);opacity:0}15%{opacity:.94}68%,100%{transform:scale(1.45);opacity:0}}
+@media(prefers-reduced-motion:no-preference){
+.circuit{animation:circuit 5s linear infinite}
+@keyframes mapPing{0%,30%,95%,100%{opacity:0;transform:scale(.12)}43%{opacity:1}75%{transform:scale(1.4);opacity:0}}
+.ping{animation:mapPing 4s linear infinite}
+@keyframes rise{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.field{animation:rise 5s ease-in-out infinite}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></defs>
 <rect width="1100" height="236" rx="22" fill="url(#bg)"/>
 <text x="42" y="59" font-size="18" letter-spacing="2.4" font-weight="bold" style="fill:#c2f284">GEOSPATIAL ML</text>
 <text x="39" y="133" font-size="41" font-weight="bold" letter-spacing="-1">Pheno Crop Analytics</text>
 <text x="42" y="188" font-size="22" style="fill:#b9c7ca">Team Orbit Eyes  /  Varanasi</text>
-<g transform="translate(15 0)"><path d="M456 106v15l145 73 143-72v-15" fill="#255744" stroke="#6ca976"/>
+<g class="field"><g transform="translate(15 0)"><path d="M456 106v15l145 73 143-72v-15" fill="#255744" stroke="#6ca976"/>
 <g clip-path="url(#field)">
 <g transform="matrix(1 .49 -1 .49 596 36)"><rect x="0" y="0" width="29" height="29" fill="#4d9648"/><rect x="30" y="0" width="29" height="29" fill="#d5d862"/><rect x="60" y="0" width="29" height="29" fill="#b9d772"/><rect x="90" y="0" width="29" height="29" fill="#56882d"/><rect x="120" y="0" width="29" height="29" fill="#91b65b"/><rect x="0" y="30" width="29" height="29" fill="#94be52"/><rect x="30" y="30" width="29" height="29" fill="#91b65b"/><rect x="60" y="30" width="29" height="29" fill="#94be52"/><rect x="90" y="30" width="29" height="29" fill="#387960"/><rect x="120" y="30" width="29" height="29" fill="#4d9648"/><rect x="0" y="60" width="29" height="29" fill="#d5d862"/><rect x="30" y="60" width="29" height="29" fill="#b9d772"/><rect x="60" y="60" width="29" height="29" fill="#d5d862"/><rect x="90" y="60" width="29" height="29" fill="#b9d772"/><rect x="120" y="60" width="29" height="29" fill="#56882d"/><rect x="0" y="90" width="29" height="29" fill="#91b65b"/><rect x="30" y="90" width="29" height="29" fill="#94be52"/><rect x="60" y="90" width="29" height="29" fill="#387960"/><rect x="90" y="90" width="29" height="29" fill="#94be52"/><rect x="120" y="90" width="29" height="29" fill="#387960"/><rect x="0" y="120" width="29" height="29" fill="#4d9648"/><rect x="30" y="120" width="29" height="29" fill="#d5d862"/><rect x="60" y="120" width="29" height="29" fill="#b9d772"/><rect x="90" y="120" width="29" height="29" fill="#56882d"/><rect x="120" y="120" width="29" height="29" fill="#b9d772"/><path d="M-10 82Q54 51 78 92 T165 72" stroke="#76decf" stroke-width="9" fill="none"/></g>
 <g class="scan"><rect x="453" width="65" height="220" fill="url(#beam)"/><path d="M518 0V230" stroke="#e1ffc9" stroke-width="3"/></g></g></g>
-<g transform="translate(785 67)"><circle cy="-7" r="6" fill="#c2f284"/><text x="22" font-size="23">NDVI</text><text x="264" text-anchor="end" font-size="25" font-weight="bold">50%</text></g><g transform="translate(785 121)"><circle cy="-7" r="6" fill="#67e6b1"/><text x="22" font-size="23">NDMI</text><text x="264" text-anchor="end" font-size="25" font-weight="bold">30%</text></g><g transform="translate(785 175)"><circle cy="-7" r="6" fill="#83c7ff"/><text x="22" font-size="23">NDWI</text><text x="264" text-anchor="end" font-size="25" font-weight="bold">20%</text></g></svg>
+</g><g transform="translate(785 67)"><circle cy="-7" r="6" fill="#c2f284"/><text x="22" font-size="23">NDVI</text><text x="264" text-anchor="end" font-size="25" font-weight="bold">50%</text></g><g transform="translate(785 121)"><circle cy="-7" r="6" fill="#67e6b1"/><text x="22" font-size="23">NDMI</text><text x="264" text-anchor="end" font-size="25" font-weight="bold">30%</text></g><g transform="translate(785 175)"><circle cy="-7" r="6" fill="#83c7ff"/><text x="22" font-size="23">NDWI</text><text x="264" text-anchor="end" font-size="25" font-weight="bold">20%</text></g><g fill="none" stroke="#c2f284"><path d="M0 216H213l12-12h118l12 12h49" opacity=".25"/><path class="circuit" d="M0 216H213l12-12h118l12 12h49" stroke-dasharray="35 505" stroke-width="2"/><circle cx="404" cy="216" r="3" fill="#c2f284"/></g><g transform="translate(550 111) scale(1 .55)" fill="none" stroke="#f4ffb9"><circle class="ping" r="27" opacity="0" stroke-width="3" style="animation-delay:0s"/></g><g transform="translate(614 75) scale(1 .55)" fill="none" stroke="#f4ffb9"><circle class="ping" r="27" opacity="0" stroke-width="3" style="animation-delay:0.44s"/></g><g transform="translate(682 121) scale(1 .55)" fill="none" stroke="#f4ffb9"><circle class="ping" r="27" opacity="0" stroke-width="3" style="animation-delay:0.88s"/></g></svg>
