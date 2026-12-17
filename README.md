@@ -1,129 +1,59 @@
-<!-- GitHub profile README: keep this file in the root of pushkkal0201-bit/pushkkal0201-bit. -->
-<!-- The original animated Matrix portrait is kept in the repository root, unchanged. -->
-
-<div align="center">
-  <img width="100%" src="./pushkkal_green_matrix_ascii_animated.svg" alt="Animated green Matrix-style ASCII portrait of Pushkkal" />
-
-  <h1>Hey, I'm Pushkkal.</h1>
-
-  <p>
-    <strong>CSE (Artificial Intelligence) student</strong> · University of Lucknow<br/>
-    <strong>Intern</strong> · Dezinet Pvt. Ltd.
-  </p>
-
-  <p><em>Building things, breaking assumptions, and learning how the whole system fits together.</em></p>
-
-  <p>
-    <a href="https://github.com/pushkkal0201-bit"><img alt="GitHub profile" src="https://img.shields.io/badge/GitHub-101C17?style=for-the-badge&amp;logo=github&amp;logoColor=7CF6A4" /></a>
-    <a href="https://www.linkedin.com/in/pushkkal-gupta-1410b6407/"><img alt="LinkedIn profile" src="https://img.shields.io/badge/LinkedIn-101C17?style=for-the-badge&amp;logo=linkedin&amp;logoColor=7CF6A4" /></a>
-    <a href="https://pushkkal0201-bit.github.io/my-portfolio/"><img alt="Personal portfolio" src="https://img.shields.io/badge/Portfolio-101C17?style=for-the-badge&amp;logo=vercel&amp;logoColor=7CF6A4" /></a>
-    <a href="mailto:pushkkal0201@gmail.com"><img alt="Email Pushkkal" src="https://img.shields.io/badge/Email-101C17?style=for-the-badge&amp;logo=gmail&amp;logoColor=7CF6A4" /></a>
-  </p>
-
-  <p>
-    <a href="#a-little-about-me">About</a> &nbsp;·&nbsp;
-    <a href="#currently-working-on-auralis">Current build</a> &nbsp;·&nbsp;
-    <a href="#things-i-use-and-learn-with">Tech</a> &nbsp;·&nbsp;
-    <a href="#other-things-im-exploring">More projects</a> &nbsp;·&nbsp;
-    <a href="#github-activity">Activity</a>
-  </p>
-</div>
-
+<!-- Original animation source: ./pushkkal_green_matrix_ascii_animated.svg -->
 <p align="center">
-  <img width="100%" src="./assets/build-signals.svg" alt="Animated status strip: Java and DSA, backend systems, AI and machine learning" />
+  <img width="100%" src="./assets/matrix-profile.svg" alt="Pushkkal Gupta — AI systems and computer vision · University of Lucknow. Falling green characters form an ASCII portrait." />
 </p>
 
-## A little about me
+<p align="center">
+  <a href="https://pushkkal0201-bit.github.io/my-portfolio/"><strong>Portfolio</strong></a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/pushkkal-gupta-1410b6407/"><strong>LinkedIn</strong></a> &nbsp; / &nbsp;
+  <a href="https://leetcode.com/u/pushkkal_dev/"><strong>LeetCode</strong></a> &nbsp; / &nbsp;
+  <a href="https://medium.com/@pushkkalgupta"><strong>Writing</strong></a> &nbsp; / &nbsp;
+  <a href="mailto:pushkkal0201@gmail.com"><strong>Email</strong></a>
+</p>
 
-I'm in my second year of CSE (Artificial Intelligence). I started out spending a lot of time with Java and DSA, and lately I've been getting more interested in how complete applications work — not just the algorithm, but the APIs, data, and decisions around it.
+I'm **Pushkkal**, a second-year computer science student at the **University of Lucknow**. I started with Java and OpenCV, turning hand gestures into mouse clicks. These days I’m interested in how to trace a model’s decision back to the evidence behind it.
 
-I like building a rough first version, figuring out why parts of it don't work, and improving it from there. Most of my projects are still evolving, and I prefer showing that process rather than pretending everything is finished.
+## Selected projects
 
-<table>
-  <tr>
-    <td width="34%" valign="top">
-      <strong>Now learning</strong><br/>
-      Backend systems, AI/ML, and practical automation.
-    </td>
-    <td width="33%" valign="top">
-      <strong>At work</strong><br/>
-      Intern at Dezinet Pvt. Ltd.
-    </td>
-    <td width="33%" valign="top">
-      <strong>One milestone</strong><br/>
-      3rd place · college Code Sprint 2026.
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/pushkkal0201-bit/RAG_Foundry"><img width="32%" src="./assets/RAG_Foundry.svg" alt="RAG_Foundry · Document retrieval" /></a>
+  <a href="https://github.com/pushkkal0201-bit/KavachAI"><img width="32%" src="./assets/KavachAI.svg" alt="KavachAI · Content moderation" /></a>
+  <a href="https://github.com/pushkkal0201-bit/ProofPay"><img width="32%" src="./assets/ProofPay.svg" alt="ProofPay · Receivables review" /></a>
+</p>
+
+**[RAG_Foundry](https://github.com/pushkkal0201-bit/RAG_Foundry)** &nbsp; · &nbsp; Document retrieval  
+I’m exploring how an inverted index speeds up BM25 search and how to check that the same documents still rank first.
+
+**[KavachAI](https://github.com/pushkkal0201-bit/KavachAI)** &nbsp; · &nbsp; AI safety  
+A moderation API in development. It routes requests to review when inference is unavailable. My next step is to measure false positives on held-out prompts.
+
+**[ProofPay](https://github.com/pushkkal0201-bit/ProofPay)** &nbsp; · &nbsp; Financial software  
+A receivables workbench that lets a reviewer trace a disputed invoice line back to its source and inspect the ledger entries behind a balance.
 
 <details>
-<summary><strong>A bit more about how I build</strong></summary>
+<summary><strong>More projects</strong> · Computer vision, job search and applied ML</summary>
 
-I usually start with the smallest version I can test. Then I work through the less visible parts: how data moves, how an API responds when something goes wrong, and whether the result is actually useful. I care more about being able to explain a design choice than making a prototype look finished.
+- [Air Cursor](https://github.com/pushkkal0201-bit/Air_Cursor) — Control a desktop cursor with phone motion.
+- [Auralis](https://github.com/pushkkal0201-bit/Auralis_Job_Search) — Find openings, assess fit and organize applications.
+- [AadharShila](https://github.com/pushkkal0201-bit/AadharShila) — Explore how evidence and policy checks inform mortgage decisions.
+- [TensorTonic Solutions](https://github.com/pushkkal0201-bit/TensorTonic-Solutions) — My Python implementations of machine learning exercises.
 
 </details>
 
-## Currently working on: Auralis
+## Toolkit
 
-<a href="https://github.com/pushkkal0201-bit/Auralis_Job_Search">
-  <img width="100%" src="./assets/auralis-workbench.svg" alt="Illustrated Auralis job-search workflow: discover opportunities, assess fit, prepare applications" />
-</a>
+| Area | Tools I use |
+| :--- | :--- |
+| Programming | `Java` `Python` `C` `JavaScript` |
+| Vision & machine learning | `OpenCV` `NumPy` `pandas` `scikit-learn` |
+| Applications | `FastAPI` `React` `Git` `GitHub Actions` |
 
-**[Auralis](https://github.com/pushkkal0201-bit/Auralis_Job_Search)** is where I'm exploring an AI-assisted job-search workflow: finding openings, assessing fit, and organizing the steps around an application.
+<sub>Intern at Dezinet Pvt. Ltd. &nbsp; · &nbsp; Third place, college Code Sprint 2026</sub>
 
-<details>
-<summary><strong>See the workflow I'm exploring</strong></summary>
+## Contributions
 
-1. **Find** relevant job openings.
-2. **Assess** how an opening lines up with a candidate's experience.
-3. **Organize** application preparation and the steps that follow.
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/pushkkal0201-bit/pushkkal0201-bit/output/neon-snake.svg" alt="Animated snake tracing my GitHub contributions" />
+</p>
 
-The illustration above is a workflow visual, not a screenshot of a finished product.
-
-</details>
-
-## Things I use and learn with
-
-| Programming | AI / data | Software & tooling |
-| :--- | :--- | :--- |
-| `Java` · `Python` · `C` · `JavaScript` | `OpenCV` · `NumPy` · `Pandas` · `scikit-learn` | `Git` · `GitHub` · `APIs` |
-
-<sub>Not an exhaustive skill list — just the tools most relevant to the work I share here. Some are still part of my learning process.</sub>
-
-## Other things I'm exploring
-
-Beyond Auralis, I've worked on computer-vision experiments, including a Java/OpenCV attendance-system prototype. I'm also interested in systems design and understanding how small projects can become reliable applications.
-
-<a href="https://github.com/pushkkal0201-bit/AadharShila">
-  <img width="100%" src="./assets/aadharshila-workflow.svg" alt="Aadharshila mortgage-underwriting workflow: evidence, policy checks, explained assessment" />
-</a>
-
-**[Aadharshila](https://github.com/pushkkal0201-bit/AadharShila)** — an evidence-driven mortgage underwriting prototype for Home Loans and Loan Against Property. It brings eligibility calculations, evidence checks, policy decisions, and assessment history into one workflow.
-
-<details>
-<summary><strong>Other experiments and interests</strong></summary>
-
-- **Computer vision:** a Java/OpenCV attendance-system prototype and other hands-on experiments.
-- **Systems design:** understanding APIs, boundaries, failure handling, and how small apps become more reliable.
-- **Industrial AI:** exploring time-series anomaly detection and edge inference.
-
-</details>
-
-## GitHub activity
-
-<div align="center">
-  <img width="96%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=pushkkal0201-bit&amp;bg_color=0B1018&amp;color=B6C7D5&amp;line=28C6AC&amp;point=8CEBDD&amp;area=true&amp;hide_border=true&amp;custom_title=Recent%20activity" alt="Recent GitHub contribution activity graph" />
-</div>
-
-<!-- This animation is generated by the existing contribution-snake workflow on the output branch. -->
-<div align="center">
-  <img width="96%" src="https://raw.githubusercontent.com/pushkkal0201-bit/pushkkal0201-bit/output/neon-snake.svg" alt="Animated GitHub contribution snake" />
-</div>
-
----
-
-<div align="center">
-  <p>I occasionally write about what I'm learning, too: <a href="https://medium.com/@pushkkalgupta"><strong>Medium</strong></a>.</p>
-  <p>If you have feedback on a project, feel free to <a href="mailto:pushkkal0201@gmail.com">reach out</a>.</p>
-  <sub>Built to be read on GitHub: links, expandable sections, and self-contained SVG illustrations. No scripts required.</sub>
-</div>
+<p align="center">Working on retrieval or computer vision? <a href="mailto:pushkkal0201@gmail.com"><strong>Let’s compare notes.</strong></a></p>
