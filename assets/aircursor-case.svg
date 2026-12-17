@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="236" viewBox="0 0 1100 236" role="img">
+<title>AirCursor · Hand tracking  /  Pinch to click</title>
+<defs><linearGradient id="bg"><stop stop-color="#080f13"/><stop offset="1" stop-color="#241d15"/></linearGradient><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.2" fill="#ffcb82" opacity=".13"/></pattern></defs>
+<style>
+text{font-family:Arial,Helvetica,sans-serif}
+.pulse{opacity:.35;animation:beat 3.6s ease-in-out infinite}
+.flow{animation:travel 1.8s linear infinite}
+.grow{animation:reveal 1.3s ease-out both}
+@keyframes beat{0%,50%,100%{opacity:.18}20%{opacity:.92}}
+@keyframes travel{to{stroke-dashoffset:-100}}
+@keyframes reveal{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media(prefers-reduced-motion:reduce){.pulse,.grow,.flow{animation:none}}
+</style>
+<rect width="1100" height="236" rx="22" fill="url(#bg)"/>
+<rect x="420" width="680" height="236" rx="22" fill="url(#dots)"/>
+<text x="42" y="59" fill="#ffcb82" font-size="18" letter-spacing="2.4" font-weight="bold">COMPUTER VISION</text>
+<text x="39" y="137" fill="#f3faf7" font-size="54" font-weight="bold" letter-spacing="-1">AirCursor</text>
+<text x="42" y="188" fill="#b9c7ca" font-size="22" >Hand tracking  /  Pinch to click</text>
+<g transform="translate(-15 5)" stroke="#ffc782" stroke-width="2.7" fill="none"><path d="M526 194L510 160L520 126L548 109L580 101M526 194L562 100L551 67L565 55L582 82M562 100L597 98L610 56L622 29L630 17M597 98L624 109L653 71L674 48L685 42M624 109L641 129L683 113L708 100L724 98M641 129L526 194"/><circle cx="526" cy="194" r="5" fill="#281e15"/><circle cx="510" cy="160" r="5" fill="#281e15"/><circle cx="520" cy="126" r="5" fill="#281e15"/><circle cx="548" cy="109" r="5" fill="#281e15"/><circle cx="580" cy="101" r="5" fill="#281e15"/><circle cx="562" cy="100" r="5" fill="#281e15"/><circle cx="551" cy="67" r="5" fill="#281e15"/><circle cx="565" cy="55" r="5" fill="#281e15"/><circle cx="582" cy="82" r="5" fill="#281e15"/><circle cx="597" cy="98" r="5" fill="#281e15"/><circle cx="610" cy="56" r="5" fill="#281e15"/><circle cx="622" cy="29" r="5" fill="#281e15"/><circle cx="630" cy="17" r="5" fill="#281e15"/><circle cx="624" cy="109" r="5" fill="#281e15"/><circle cx="653" cy="71" r="5" fill="#281e15"/><circle cx="674" cy="48" r="5" fill="#281e15"/><circle cx="685" cy="42" r="5" fill="#281e15"/><circle cx="641" cy="129" r="5" fill="#281e15"/><circle cx="683" cy="113" r="5" fill="#281e15"/><circle cx="708" cy="100" r="5" fill="#281e15"/><circle cx="724" cy="98" r="5" fill="#281e15"/><circle class="pulse" cx="581" cy="92" r="22" fill="#ffca75"/></g><path d="M735 118H834" stroke="#ffd192" stroke-width="3" class="flow" stroke-dasharray="8 12"/><rect x="853" y="38" width="200" height="144" rx="14" fill="#201f1e" stroke="#b18655" stroke-width="2"/><path d="M853 67h200M940 182v23m26-23v23m-57 0h86" stroke="#b18655" stroke-width="3"/><circle cx="952" cy="105" r="27" class="pulse" fill="#ffcf81"/><path d="M952 105l10 53 11-16 16 20 9-8-16-20 20-5Z" fill="#ffe4b3"/></svg>
