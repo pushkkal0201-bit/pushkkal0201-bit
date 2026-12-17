@@ -20,7 +20,7 @@
     .sans { font-family: Inter, Segoe UI, Arial, sans-serif; }
     .portraitRow { fill: #b6ffbe; font-size: 10.6px; letter-spacing: 0.2px; opacity: 1; animation: rowDrop 820ms cubic-bezier(.17,.84,.44,1) both; }
     .portraitRow.dim { fill: #7efb93; }
-    .rain { fill: #63ff75; opacity: .25; font-size: 13px; writing-mode:vertical-rl; text-orientation:upright; animation: rain linear infinite; }
+    .rain { fill: #63ff75; opacity: .20; font-size: 13px; writing-mode:vertical-rl; text-orientation:upright; animation: rain linear infinite; }
     .scan { animation: scan 4s linear infinite; }
     .flicker { animation: flicker 4s steps(1) infinite; }
     .cursor { animation: blink 1s step-end infinite; }
@@ -58,11 +58,38 @@
   </linearGradient>
 <radialGradient id="wash" cx="81%" cy="50%" r="66%"><stop stop-color="#0a3022"/><stop offset="1" stop-color="#070f10"/></radialGradient>
 <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#95ffcb" opacity=".16"/></pattern>
-</defs>
+<style>
+@keyframes revolve{to{transform:rotate(360deg)}}
+
+@keyframes sweep{0%,10%{transform:translateY(0);opacity:0}19%,72%{opacity:.8}85%,100%{transform:translateY(440px);opacity:0}}
+
+@keyframes typingCursor{0%,88%,100%{transform:translateX(-222px)}23%,74%{transform:translateX(0)}}
+@keyframes type{0%,100%{transform:scaleX(0)}23%,74%{transform:scaleX(1)}88%{transform:scaleX(0)}}
+@keyframes trace{from{stroke-dashoffset:950}to{stroke-dashoffset:0}}
+@keyframes terrain{0%{transform:translateY(-9px)}100%{transform:translateY(8px)}}
+@media(prefers-reduced-motion:no-preference){
+.spin{animation:revolve 34s linear infinite}
+.reverse{animation:revolve 26s linear infinite reverse}
+
+.sweep{animation:sweep 6s ease-in-out infinite}
+.caret{animation:typingCursor 7s steps(16) infinite, blink 1s step-end infinite}
+.type{animation:type 7s steps(16) infinite}
+.trace{animation:trace 7s linear infinite}
+.terrain{animation:terrain 5s ease-in-out infinite alternate}
+}
+</style><linearGradient id="ray"><stop stop-color="#82fff4" stop-opacity="0"/><stop offset=".5" stop-color="#aaffde"/><stop offset="1" stop-color="#82fff4" stop-opacity="0"/></linearGradient><clipPath id="command"><rect class="type" width="222" height="38"/></clipPath></defs>
 <g clip-path="url(#cardClip)">
 <rect width="1320" height="540" fill="url(#wash)"/>
 <rect x="770" width="550" height="540" fill="url(#grid)"/>
-<g transform="translate(765 -135)"><g clip-path="url(#portraitClip)" filter="url(#glow)">
+<g stroke="#56eec6" fill="none" stroke-width="1.3">
+<path class="terrain" style="animation-delay:-0s" opacity="0.09" d="M-5 520 Q125 470 260 505 T535 495 Q670 426 814 506"/><path class="terrain" style="animation-delay:-0.28s" opacity="0.104" d="M-5 525 Q125 482 260 509 T535 501 Q670 438 814 513"/><path class="terrain" style="animation-delay:-0.56s" opacity="0.118" d="M-5 530 Q125 494 260 513 T535 507 Q670 450 814 520"/><path class="terrain" style="animation-delay:-0.8400000000000001s" opacity="0.132" d="M-5 535 Q125 506 260 517 T535 513 Q670 462 814 527"/><path class="terrain" style="animation-delay:-1.12s" opacity="0.146" d="M-5 540 Q125 518 260 521 T535 519 Q670 474 814 534"/><path class="terrain" style="animation-delay:-1.4000000000000001s" opacity="0.16" d="M-5 545 Q125 530 260 525 T535 525 Q670 486 814 541"/><path class="terrain" style="animation-delay:-1.6800000000000002s" opacity="0.174" d="M-5 550 Q125 542 260 529 T535 531 Q670 498 814 548"/><path class="terrain" style="animation-delay:-1.9600000000000002s" opacity="0.188" d="M-5 555 Q125 554 260 533 T535 537 Q670 510 814 555"/><path class="terrain" style="animation-delay:-2.24s" opacity="0.202" d="M-5 560 Q125 566 260 537 T535 543 Q670 522 814 562"/><path class="terrain" style="animation-delay:-2.5200000000000005s" opacity="0.216" d="M-5 565 Q125 578 260 541 T535 549 Q670 534 814 569"/><path class="terrain" style="animation-delay:-2.8000000000000003s" opacity="0.23" d="M-5 570 Q125 590 260 545 T535 555 Q670 546 814 576"/><path class="terrain" style="animation-delay:-3.08s" opacity="0.244" d="M-5 575 Q125 602 260 549 T535 561 Q670 558 814 583"/>
+<path opacity=".24" d="M415 72h175l44 44h91l54 54"/><path class="trace" d="M415 72h175l44 44h91l54 54" stroke-dasharray="44 906" style="animation-delay:-0s" stroke-width="2.5"/><path opacity=".24" d="M415 82h163l44 44h103l54 54"/><path class="trace" d="M415 82h163l44 44h103l54 54" stroke-dasharray="44 906" style="animation-delay:-2s" stroke-width="2.5"/><path opacity=".24" d="M415 92h151l44 44h115l54 54"/><path class="trace" d="M415 92h151l44 44h115l54 54" stroke-dasharray="44 906" style="animation-delay:-4s" stroke-width="2.5"/>
+</g><g transform="translate(1033 270)" fill="none" stroke="#71ffb9">
+<circle r="234" opacity=".22"/><circle r="206" opacity=".24" stroke-dasharray="1 7" stroke-width="8"/>
+<g class="spin" opacity=".74"><circle r="224" stroke-width="2" stroke-dasharray="131 22 44 85 8 62"/><circle r="220" stroke-width="6" stroke-dasharray="4 5 4 5 4 322"/><circle cy="-224" r="5" fill="#caffda" filter="url(#glow)"/></g>
+<g class="reverse" opacity=".58" stroke="#57dcd4"><circle r="244" stroke-width="3" stroke-dasharray="33 105 120 126"/><circle r="241" stroke-dasharray="1 7" stroke-width="5"/></g>
+<path d="M-267 0h74M193 0h74M0-254v35M0 220v35" stroke-width="2"/>
+</g><g transform="translate(765 -135)"><g clip-path="url(#portraitClip)" filter="url(#glow)">
 <text x="42.4" y="-120" class="mono rain" style="animation-duration:5.00s; animation-delay:-0.00s">+=@0{-=(%]1*=/&lt;}:\1+[$\|+)&amp;(-]&amp;)&amp;\[-.}-$|1@0}</text>
 <text x="56.3" y="-120" class="mono rain" style="animation-duration:5.55s; animation-delay:-0.37s">)#\.}/&amp;#-+=&lt;%@/*]}+}11=)$&amp;&lt;#&lt;[|@\$[&gt;..&gt;-]{\++</text>
 <text x="74.7" y="-120" class="mono rain" style="animation-duration:6.10s; animation-delay:-0.74s">&amp;([$*]&gt;(-)]&amp;%].]=.\/+}0#;1//}&lt;(-|@]|=&amp;}:*(*=$</text>
@@ -133,10 +160,10 @@
 </g>
 <g clip-path="url(#portraitClip)"><rect x="36" y="118" width="488" height="26" fill="url(#scanG)" opacity="0.20" class="scan"/></g>
 </g>
-<path d="M814 70V38h32m374 0h32v32m0 400v32h-32m-374 0h-32v-32" stroke="#69e99c" stroke-width="2" fill="none"/>
+<g class="sweep" opacity="0"><rect x="818" y="48" width="426" height="3" fill="url(#ray)" filter="url(#glow)"/><rect x="818" y="37" width="426" height="22" fill="url(#ray)" opacity=".18"/></g><path d="M814 70V38h32m374 0h32v32m0 400v32h-32m-374 0h-32v-32" stroke="#69e99c" stroke-width="2" fill="none"/>
 <g class="mono" font-size="23" fill="#82f7ac">
 <text x="72" y="97" letter-spacing="3">~/pushkkal0201-bit</text>
-<text x="72" y="450" fill="#88edaf">$ ls projects/<tspan class="cursor">_</tspan></text>
+<text x="72" y="450">$</text><g transform="translate(101 424)" clip-path="url(#command)"><text y="26" fill="#acffcd">ls -la projects/</text></g><g transform="translate(101 424)"><text class="caret" x="222" y="26">_</text></g>
 </g>
 <g class="sans">
 <text x="66" y="226" font-size="84" font-weight="700" letter-spacing="-3" fill="#f0fff6">Pushkkal Gupta<tspan fill="#6cf39d">.</tspan></text>
