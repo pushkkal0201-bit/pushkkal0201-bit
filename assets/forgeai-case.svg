@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="236" viewBox="0 0 1100 236" role="img">
+<title>ForgeAI · Change impact  /  Import graph</title>
+<defs><linearGradient id="bg"><stop stop-color="#080f13"/><stop offset="1" stop-color="#0a1a26"/></linearGradient><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.2" fill="#8cd8ff" opacity=".13"/></pattern></defs>
+<style>
+text{font-family:Arial,Helvetica,sans-serif}
+.pulse{opacity:.35;animation:beat 3.6s ease-in-out infinite}
+.flow{animation:travel 1.8s linear infinite}
+.grow{animation:reveal 1.3s ease-out both}
+@keyframes beat{0%,50%,100%{opacity:.18}20%{opacity:.92}}
+@keyframes travel{to{stroke-dashoffset:-100}}
+@keyframes reveal{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media(prefers-reduced-motion:reduce){.pulse,.grow,.flow{animation:none}}
+</style>
+<rect width="1100" height="236" rx="22" fill="url(#bg)"/>
+<rect x="420" width="680" height="236" rx="22" fill="url(#dots)"/>
+<text x="42" y="59" fill="#8cd8ff" font-size="18" letter-spacing="2.4" font-weight="bold">DEVELOPER TOOLS</text>
+<text x="39" y="137" fill="#f3faf7" font-size="54" font-weight="bold" letter-spacing="-1">ForgeAI</text>
+<text x="42" y="188" fill="#b9c7ca" font-size="22" >Change impact  /  Import graph</text>
+<path d="M540 111H945" stroke="#40596c" stroke-width="3"/><path d="M540 111H945" stroke="#8cd8ff" stroke-width="4" class="flow" stroke-dasharray="10 15"/><g transform="translate(510 111)"><circle r="34" fill="#102330" stroke="#80ceff" stroke-width="2"/><circle r="29" class="pulse" style="animation-delay:0s" fill="#81d4ff"/><path d="m-10 -9 -10 9 10 9m20-18 10 9-10 9M4-14l-8 28" fill="none" stroke="#b6e6ff" stroke-width="3"/><text x="0" y="-62" fill="#98cbe5" font-size="21" text-anchor="middle">Changed</text><text x="0" y="80" fill="#f1f9ff" font-size="22" text-anchor="middle">core.ts</text></g><g transform="translate(725 111)"><circle r="34" fill="#102330" stroke="#80ceff" stroke-width="2"/><circle r="29" class="pulse" style="animation-delay:0.85s" fill="#81d4ff"/><path d="m-10 -9 -10 9 10 9m20-18 10 9-10 9M4-14l-8 28" fill="none" stroke="#b6e6ff" stroke-width="3"/><text x="0" y="-62" fill="#98cbe5" font-size="21" text-anchor="middle">Direct</text><text x="0" y="80" fill="#f1f9ff" font-size="22" text-anchor="middle">service.ts</text></g><g transform="translate(940 111)"><circle r="34" fill="#102330" stroke="#80ceff" stroke-width="2"/><circle r="29" class="pulse" style="animation-delay:1.7s" fill="#81d4ff"/><path d="m-10 -9 -10 9 10 9m20-18 10 9-10 9M4-14l-8 28" fill="none" stroke="#b6e6ff" stroke-width="3"/><text x="0" y="-62" fill="#98cbe5" font-size="21" text-anchor="middle">Indirect</text><text x="0" y="80" fill="#f1f9ff" font-size="22" text-anchor="middle">consumer.test.ts</text></g></svg>
